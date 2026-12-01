@@ -1,6 +1,6 @@
 """Grounded self-attention + NA-RFM steering on SD 1.5: if the reference's layout is locked, does Evelyn's blur
 direction add background blur without changing the scene? Scored with Evelyn's round-48 Pareto scorer (same
-prompts, seeds, sampler, regions, metrics and rules as q2-pareto48). Brian Chen with Claude (AI), Nov 2026.
+prompts, seeds, sampler, regions, metrics and rules as q2-pareto48). 
 
 Why. NA-RFM's learned direction separates sharp from blurred activations (test AUC about 1.0), but pushing along it
 changes scene structure together with appearance (pareto48, mid layer, m1, all steps: 7/10 respond, 0/10 preserved;
