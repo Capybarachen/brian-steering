@@ -1,6 +1,4 @@
-"""Round 7 (Evelyn's experiment 2): Concept-Sliders overfit audit for a background-blur LoRA slider in SD 1.5.
-Brian Chen with Claude (AI), Dec 2026. Plan and code written by Claude from Evelyn's outline; run by Brian.
-
+"""
 Question. Rounds 1-6 were training-free and could not reach the requested ~3 px background blur while keeping the
 scene. Before spending effort on a trained method, check the simplest trained one end to end on a tiny set it
 should be able to memorise. If it cannot even overfit, the pipeline (pairs, objective, injection) is the problem,
