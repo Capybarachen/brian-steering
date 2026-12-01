@@ -1,0 +1,117 @@
+{
+ "select": [
+  "gsbg|m1|cab",
+  "gs|m0.75|cab"
+ ],
+ "bar": {
+  "promising": "respond_and_preserved >= 2/3 of eligible (8 of 12)",
+  "primary": "on_target and preserved"
+ },
+ "eligible": 10,
+ "rows": [
+  {
+   "cfg_key": "gsbg|m1",
+   "n": 10,
+   "blur_x": 0.24591530841603615,
+   "scene": 0.08859214186668396,
+   "dino_subj": 0.9868381917476654,
+   "iou": 0.9704163481939361,
+   "on_target_and_pres": 0,
+   "resp_and_pres": 5,
+   "on_target": 1,
+   "response": 9,
+   "preserved": 5,
+   "measurable": 8,
+   "de_med": 3.162288832243588,
+   "r_med_measurable": 1.2392128476954214,
+   "fail_counts": {
+    "dino_subj": 0,
+    "iou": 1,
+    "shift": 1,
+    "subj_sharp": 0,
+    "de": 4,
+    "scene": 0
+   },
+   "fail_de_only": 4,
+   "promising": false
+  },
+  {
+   "cfg_key": "gsbg|m1|cab",
+   "n": 10,
+   "blur_x": 0.24592756354471457,
+   "scene": 0.08842334151268005,
+   "dino_subj": 0.9857887029647827,
+   "iou": 0.965240863558473,
+   "on_target_and_pres": 0,
+   "resp_and_pres": 5,
+   "on_target": 1,
+   "response": 9,
+   "preserved": 6,
+   "measurable": 8,
+   "de_med": 2.6190751909835175,
+   "r_med_measurable": 1.2380341024372103,
+   "fail_counts": {
+    "dino_subj": 0,
+    "iou": 1,
+    "shift": 1,
+    "subj_sharp": 0,
+    "de": 3,
+    "scene": 0
+   },
+   "fail_de_only": 3,
+   "promising": false
+  },
+  {
+   "cfg_key": "gs|m0.75",
+   "n": 10,
+   "blur_x": 0.21666657418207524,
+   "scene": 0.07672315835952759,
+   "dino_subj": 0.9652098119258881,
+   "iou": 0.9684472027789287,
+   "on_target_and_pres": 0,
+   "resp_and_pres": 5,
+   "on_target": 1,
+   "response": 10,
+   "preserved": 5,
+   "measurable": 8,
+   "de_med": 2.8114312573866043,
+   "r_med_measurable": 1.1656887761091934,
+   "fail_counts": {
+    "dino_subj": 0,
+    "iou": 1,
+    "shift": 1,
+    "subj_sharp": 1,
+    "de": 4,
+    "scene": 0
+   },
+   "fail_de_only": 3,
+   "promising": false
+  },
+  {
+   "cfg_key": "gs|m0.75|cab",
+   "n": 10,
+   "blur_x": 0.21870459877558002,
+   "scene": 0.07714048027992249,
+   "dino_subj": 0.9652560651302338,
+   "iou": 0.967333240580817,
+   "on_target_and_pres": 0,
+   "resp_and_pres": 8,
+   "on_target": 1,
+   "response": 9,
+   "preserved": 8,
+   "measurable": 8,
+   "de_med": 2.269549982075784,
+   "r_med_measurable": 1.1621546568153283,
+   "fail_counts": {
+    "dino_subj": 0,
+    "iou": 1,
+    "shift": 1,
+    "subj_sharp": 1,
+    "de": 0,
+    "scene": 0
+   },
+   "fail_de_only": 0,
+   "promising": true
+  }
+ ]
+}
