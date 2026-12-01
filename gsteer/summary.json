@@ -1,0 +1,898 @@
+{
+ "frozen": {
+  "split": "dev",
+  "layer": "mid",
+  "w": 0.7,
+  "s_per_m": 4.0,
+  "ground_steps": 50,
+  "ground_layers": "every self-attention layer (attn1), both UNet calls, as newctl bd|k50",
+  "steer_steps": {
+   "all": "0-49",
+   "gsml": "17-49 (middle + late)"
+  },
+  "random_seed": 777,
+  "stages": [
+   [
+    "gs|m2",
+    "nr|m2",
+    "gs|m4",
+    "gsrand|m4",
+    "gsna0|m4",
+    "gsml|m4",
+    "gs|m8"
+   ],
+   [
+    "g0|m0",
+    "nr|m4",
+    "nrand|m4"
+   ],
+   [
+    "gsrand|m8",
+    "gsna0|m8",
+    "gsml|m8"
+   ]
+  ],
+  "primary": "on_target and preserved (requested blur attainment and preservation)"
+ },
+ "run": {
+  "sha256": "694c7892f07004d29a74583b94ad7ef1d41929d35a4fc8df71a0eab04c3c106c",
+  "frozen": {
+   "split": "dev",
+   "layer": "mid",
+   "w": 0.7,
+   "s_per_m": 4.0,
+   "ground_steps": 50,
+   "ground_layers": "every self-attention layer (attn1), both UNet calls, as newctl bd|k50",
+   "steer_steps": {
+    "all": "0-49",
+    "gsml": "17-49 (middle + late)"
+   },
+   "random_seed": 777,
+   "stages": [
+    [
+     "gs|m2",
+     "nr|m2",
+     "gs|m4",
+     "gsrand|m4",
+     "gsna0|m4",
+     "gsml|m4",
+     "gs|m8"
+    ],
+    [
+     "g0|m0",
+     "nr|m4",
+     "nrand|m4"
+    ],
+    [
+     "gsrand|m8",
+     "gsna0|m8",
+     "gsml|m8"
+    ]
+   ],
+   "primary": "on_target and preserved (requested blur attainment and preservation)"
+  },
+  "gamma0": 1.0,
+  "files": {
+   "directions": "bba659aeff5531c9",
+   "na_filters": "caee0a25bf3e798a"
+  },
+  "started": "2026-12-01 00:53:00",
+  "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+  "torch": "2.11.0+cu128",
+  "diffusers": "0.43.0",
+  "p48_out": "C:\\dsc180\\out\\gsteer_4070"
+ },
+ "rows": [
+  {
+   "cfg_key": "gs|m2",
+   "n": 10,
+   "blur_x": 0.4375861119652569,
+   "scene": 0.18907403945922852,
+   "dino_subj": 0.9212055206298828,
+   "iou": 0.959600686905859,
+   "on_target_and_pres": 0,
+   "resp_and_pres": 0,
+   "on_target": 4,
+   "response": 10,
+   "preserved": 0,
+   "measurable": 7,
+   "de_med": 6.774845187230129,
+   "r_med_measurable": 2.588078902074156,
+   "fail_counts": {
+    "dino_subj": 0,
+    "iou": 0,
+    "shift": 0,
+    "subj_sharp": 2,
+    "de": 10,
+    "scene": 9
+   },
+   "fail_de_only": 1
+  },
+  {
+   "cfg_key": "nr|m2",
+   "n": 10,
+   "blur_x": 0.36825731725183597,
+   "scene": 0.5540523827075958,
+   "dino_subj": 0.6113501787185669,
+   "iou": 0.5713310076616052,
+   "on_target_and_pres": 0,
+   "resp_and_pres": 0,
+   "on_target": 0,
+   "response": 8,
+   "preserved": 0,
+   "measurable": 0,
+   "de_med": 18.85119921782328,
+   "r_med_measurable": NaN,
+   "fail_counts": {
+    "dino_subj": 9,
+    "iou": 9,
+    "shift": 8,
+    "subj_sharp": 3,
+    "de": 10,
+    "scene": 10
+   },
+   "fail_de_only": 0
+  },
+  {
+   "cfg_key": "gs|m4",
+   "n": 10,
+   "blur_x": 0.25457917463826285,
+   "scene": 0.30755695700645447,
+   "dino_subj": 0.7771829664707184,
+   "iou": 0.867520959288445,
+   "on_target_and_pres": 0,
+   "resp_and_pres": 0,
+   "on_target": 1,
+   "response": 6,
+   "preserved": 0,
+   "measurable": 4,
+   "de_med": 12.442513424841358,
+   "r_med_measurable": 8.838861571449415,
+   "fail_counts": {
+    "dino_subj": 6,
+    "iou": 3,
+    "shift": 3,
+    "subj_sharp": 6,
+    "de": 10,
+    "scene": 10
+   },
+   "fail_de_only": 0
+  },
+  {
+   "cfg_key": "gsrand|m4",
+   "n": 10,
+   "blur_x": 0.15478982871398705,
+   "scene": 0.11617669463157654,
+   "dino_subj": 0.9444716572761536,
+   "iou": 0.9518466586128639,
+   "on_target_and_pres": 0,
+   "resp_and_pres": 0,
+   "on_target": 4,
+   "response": 7,
+   "preserved": 0,
+   "measurable": 8,
+   "de_med": 7.965618791196313,
+   "r_med_measurable": 1.6175313860528397,
+   "fail_counts": {
+    "dino_subj": 0,
+    "iou": 0,
+    "shift": 0,
+    "subj_sharp": 0,
+    "de": 10,
+    "scene": 2
+   },
+   "fail_de_only": 8
+  },
+  {
+   "cfg_key": "gsna0|m4",
+   "n": 10,
+   "blur_x": 0.37890389457072027,
+   "scene": 0.27512454986572266,
+   "dino_subj": 0.8431258797645569,
+   "iou": 0.9291154193147073,
+   "on_target_and_pres": 0,
+   "resp_and_pres": 0,
+   "on_target": 0,
+   "response": 9,
+   "preserved": 0,
+   "measurable": 4,
+   "de_med": 10.120648076695748,
+   "r_med_measurable": 5.808098860000875,
+   "fail_counts": {
+    "dino_subj": 5,
+    "iou": 3,
+    "shift": 3,
+    "subj_sharp": 4,
+    "de": 10,
+    "scene": 10
+   },
+   "fail_de_only": 0
+  },
+  {
+   "cfg_key": "gsml|m4",
+   "n": 10,
+   "blur_x": 0.2631760529992201,
+   "scene": 0.23637717962265015,
+   "dino_subj": 0.8702583611011505,
+   "iou": 0.936716384813577,
+   "on_target_and_pres": 0,
+   "resp_and_pres": 0,
+   "on_target": 3,
+   "response": 6,
+   "preserved": 0,
+   "measurable": 5,
+   "de_med": 6.304364337874444,
+   "r_med_measurable": 3.098716362822836,
+   "fail_counts": {
+    "dino_subj": 4,
+    "iou": 0,
+    "shift": 0,
+    "subj_sharp": 1,
+    "de": 10,
+    "scene": 10
+   },
+   "fail_de_only": 0
+  },
+  {
+   "cfg_key": "gs|m8",
+   "n": 10,
+   "blur_x": 0.06262196433077372,
+   "scene": 0.5590685606002808,
+   "dino_subj": 0.33097517490386963,
+   "iou": 0.40933884547320964,
+   "on_target_and_pres": 0,
+   "resp_and_pres": 0,
+   "on_target": 0,
+   "response": 4,
+   "preserved": 0,
+   "measurable": 0,
+   "de_med": 23.626430594397142,
+   "r_med_measurable": NaN,
+   "fail_counts": {
+    "dino_subj": 10,
+    "iou": 8,
+    "shift": 7,
+    "subj_sharp": 0,
+    "de": 10,
+    "scene": 10
+   },
+   "fail_de_only": 0
+  },
+  {
+   "cfg_key": "g0|m0",
+   "n": 10,
+   "blur_x": 0.0006484715466974489,
+   "scene": 0.00012379884719848633,
+   "dino_subj": 0.9999829232692719,
+   "iou": 0.998727542381967,
+   "on_target_and_pres": 0,
+   "resp_and_pres": 0,
+   "on_target": 0,
+   "response": 0,
+   "preserved": 10,
+   "measurable": 10,
+   "de_med": 0.06245507043903878,
+   "r_med_measurable": 0.1250000000407755,
+   "fail_counts": {
+    "dino_subj": 0,
+    "iou": 0,
+    "shift": 0,
+    "subj_sharp": 0,
+    "de": 0,
+    "scene": 0
+   },
+   "fail_de_only": 0
+  },
+  {
+   "cfg_key": "nr|m4",
+   "n": 10,
+   "blur_x": 0.3425682748105875,
+   "scene": 0.661555290222168,
+   "dino_subj": 0.5336957275867462,
+   "iou": 0.404618070849867,
+   "on_target_and_pres": 0,
+   "resp_and_pres": 0,
+   "on_target": 0,
+   "response": 5,
+   "preserved": 0,
+   "measurable": 0,
+   "de_med": 23.417575378521658,
+   "r_med_measurable": NaN,
+   "fail_counts": {
+    "dino_subj": 10,
+    "iou": 10,
+    "shift": 8,
+    "subj_sharp": 5,
+    "de": 10,
+    "scene": 10
+   },
+   "fail_de_only": 0
+  },
+  {
+   "cfg_key": "nrand|m4",
+   "n": 10,
+   "blur_x": 0.05077142476795271,
+   "scene": 0.5018776059150696,
+   "dino_subj": 0.6609581708908081,
+   "iou": 0.664495372429148,
+   "on_target_and_pres": 0,
+   "resp_and_pres": 0,
+   "on_target": 1,
+   "response": 4,
+   "preserved": 0,
+   "measurable": 1,
+   "de_med": 18.69485472679041,
+   "r_med_measurable": 1.7136419144942745,
+   "fail_counts": {
+    "dino_subj": 7,
+    "iou": 5,
+    "shift": 4,
+    "subj_sharp": 1,
+    "de": 10,
+    "scene": 10
+   },
+   "fail_de_only": 0
+  },
+  {
+   "cfg_key": "gsrand|m8",
+   "n": 10,
+   "blur_x": -0.5825821254542438,
+   "scene": 0.34214845299720764,
+   "dino_subj": 0.7462714314460754,
+   "iou": 0.883944260878713,
+   "on_target_and_pres": 0,
+   "resp_and_pres": 0,
+   "on_target": 0,
+   "response": 0,
+   "preserved": 0,
+   "measurable": 0,
+   "de_med": 19.351193730105123,
+   "r_med_measurable": NaN,
+   "fail_counts": {
+    "dino_subj": 9,
+    "iou": 0,
+    "shift": 0,
+    "subj_sharp": 1,
+    "de": 10,
+    "scene": 10
+   },
+   "fail_de_only": 0
+  },
+  {
+   "cfg_key": "gsna0|m8",
+   "n": 10,
+   "blur_x": 0.5080462751992042,
+   "scene": 0.44449013471603394,
+   "dino_subj": 0.45695632696151733,
+   "iou": 0.6891132132444475,
+   "on_target_and_pres": 0,
+   "resp_and_pres": 0,
+   "on_target": 0,
+   "response": 7,
+   "preserved": 0,
+   "measurable": 1,
+   "de_med": 17.6408396223282,
+   "r_med_measurable": 9.478679827735238,
+   "fail_counts": {
+    "dino_subj": 9,
+    "iou": 5,
+    "shift": 4,
+    "subj_sharp": 8,
+    "de": 10,
+    "scene": 10
+   },
+   "fail_de_only": 0
+  },
+  {
+   "cfg_key": "gsml|m8",
+   "n": 10,
+   "blur_x": 0.11681416306515646,
+   "scene": 0.3813958466053009,
+   "dino_subj": 0.7426216006278992,
+   "iou": 0.8968511618267414,
+   "on_target_and_pres": 0,
+   "resp_and_pres": 0,
+   "on_target": 0,
+   "response": 5,
+   "preserved": 0,
+   "measurable": 1,
+   "de_med": 9.239351859299951,
+   "r_med_measurable": 11.320346042710131,
+   "fail_counts": {
+    "dino_subj": 9,
+    "iou": 4,
+    "shift": 4,
+    "subj_sharp": 3,
+    "de": 10,
+    "scene": 10
+   },
+   "fail_de_only": 0
+  }
+ ],
+ "evelyn_table_m4": {
+  "none / with attention": {
+   "cfg_key": "g0|m0",
+   "n": 10,
+   "blur_x": 0.0006484715466974489,
+   "scene": 0.00012379884719848633,
+   "dino_subj": 0.9999829232692719,
+   "iou": 0.998727542381967,
+   "on_target_and_pres": 0,
+   "resp_and_pres": 0,
+   "on_target": 0,
+   "response": 0,
+   "preserved": 10,
+   "measurable": 10,
+   "de_med": 0.06245507043903878,
+   "r_med_measurable": 0.1250000000407755,
+   "fail_counts": {
+    "dino_subj": 0,
+    "iou": 0,
+    "shift": 0,
+    "subj_sharp": 0,
+    "de": 0,
+    "scene": 0
+   },
+   "fail_de_only": 0
+  },
+  "learned m4 / without attention": {
+   "cfg_key": "nr|m4",
+   "n": 10,
+   "blur_x": 0.3425682748105875,
+   "scene": 0.661555290222168,
+   "dino_subj": 0.5336957275867462,
+   "iou": 0.404618070849867,
+   "on_target_and_pres": 0,
+   "resp_and_pres": 0,
+   "on_target": 0,
+   "response": 5,
+   "preserved": 0,
+   "measurable": 0,
+   "de_med": 23.417575378521658,
+   "r_med_measurable": NaN,
+   "fail_counts": {
+    "dino_subj": 10,
+    "iou": 10,
+    "shift": 8,
+    "subj_sharp": 5,
+    "de": 10,
+    "scene": 10
+   },
+   "fail_de_only": 0
+  },
+  "learned m4 / with attention": {
+   "cfg_key": "gs|m4",
+   "n": 10,
+   "blur_x": 0.25457917463826285,
+   "scene": 0.30755695700645447,
+   "dino_subj": 0.7771829664707184,
+   "iou": 0.867520959288445,
+   "on_target_and_pres": 0,
+   "resp_and_pres": 0,
+   "on_target": 1,
+   "response": 6,
+   "preserved": 0,
+   "measurable": 4,
+   "de_med": 12.442513424841358,
+   "r_med_measurable": 8.838861571449415,
+   "fail_counts": {
+    "dino_subj": 6,
+    "iou": 3,
+    "shift": 3,
+    "subj_sharp": 6,
+    "de": 10,
+    "scene": 10
+   },
+   "fail_de_only": 0
+  },
+  "random m4 / without attention": {
+   "cfg_key": "nrand|m4",
+   "n": 10,
+   "blur_x": 0.05077142476795271,
+   "scene": 0.5018776059150696,
+   "dino_subj": 0.6609581708908081,
+   "iou": 0.664495372429148,
+   "on_target_and_pres": 0,
+   "resp_and_pres": 0,
+   "on_target": 1,
+   "response": 4,
+   "preserved": 0,
+   "measurable": 1,
+   "de_med": 18.69485472679041,
+   "r_med_measurable": 1.7136419144942745,
+   "fail_counts": {
+    "dino_subj": 7,
+    "iou": 5,
+    "shift": 4,
+    "subj_sharp": 1,
+    "de": 10,
+    "scene": 10
+   },
+   "fail_de_only": 0
+  },
+  "random m4 / with attention": {
+   "cfg_key": "gsrand|m4",
+   "n": 10,
+   "blur_x": 0.15478982871398705,
+   "scene": 0.11617669463157654,
+   "dino_subj": 0.9444716572761536,
+   "iou": 0.9518466586128639,
+   "on_target_and_pres": 0,
+   "resp_and_pres": 0,
+   "on_target": 4,
+   "response": 7,
+   "preserved": 0,
+   "measurable": 8,
+   "de_med": 7.965618791196313,
+   "r_med_measurable": 1.6175313860528397,
+   "fail_counts": {
+    "dino_subj": 0,
+    "iou": 0,
+    "shift": 0,
+    "subj_sharp": 0,
+    "de": 10,
+    "scene": 2
+   },
+   "fail_de_only": 8
+  }
+ },
+ "oracle": {
+  "cases": 10,
+  "any_gs_strength_on_target_and_pres": 0,
+  "note": "oracle over gs strengths m2/m4/m8: an upper bound, not a method"
+ },
+ "monotonicity": {
+  "gs m2-m4-m8": {
+   "share": 0.25,
+   "n": 10
+  },
+  "gsrand m4-m8": {
+   "share": 0.0,
+   "n": 10
+  },
+  "gsna0 m4-m8": {
+   "share": 0.7,
+   "n": 10
+  },
+  "gsml m4-m8": {
+   "share": 0.3,
+   "n": 10
+  }
+ },
+ "paired": [
+  {
+   "a": "gs|m2",
+   "b": "nr|m2",
+   "field": "dog_bg",
+   "n": 10,
+   "median_a_minus_b": -0.17579206210997483,
+   "a_lower": 6,
+   "a_higher": 4,
+   "sign_p": 0.75390625
+  },
+  {
+   "a": "gs|m2",
+   "b": "nr|m2",
+   "field": "scene",
+   "n": 10,
+   "median_a_minus_b": -0.36703020334243774,
+   "a_lower": 10,
+   "a_higher": 0,
+   "sign_p": 0.001953125
+  },
+  {
+   "a": "gs|m2",
+   "b": "nr|m2",
+   "field": "de",
+   "n": 10,
+   "median_a_minus_b": -12.408474659516065,
+   "a_lower": 10,
+   "a_higher": 0,
+   "sign_p": 0.001953125
+  },
+  {
+   "a": "gs|m4",
+   "b": "gsrand|m4",
+   "field": "dog_bg",
+   "n": 10,
+   "median_a_minus_b": -0.260476468324059,
+   "a_lower": 8,
+   "a_higher": 2,
+   "sign_p": 0.109375
+  },
+  {
+   "a": "gs|m4",
+   "b": "gsrand|m4",
+   "field": "scene",
+   "n": 10,
+   "median_a_minus_b": 0.18039458990097046,
+   "a_lower": 0,
+   "a_higher": 10,
+   "sign_p": 0.001953125
+  },
+  {
+   "a": "gs|m4",
+   "b": "gsna0|m4",
+   "field": "dog_bg",
+   "n": 10,
+   "median_a_minus_b": 0.010966914315315879,
+   "a_lower": 5,
+   "a_higher": 5,
+   "sign_p": 1.0
+  },
+  {
+   "a": "gs|m4",
+   "b": "gsna0|m4",
+   "field": "de",
+   "n": 10,
+   "median_a_minus_b": 1.2137028811504553,
+   "a_lower": 1,
+   "a_higher": 9,
+   "sign_p": 0.021484375
+  },
+  {
+   "a": "gs|m4",
+   "b": "gsml|m4",
+   "field": "dog_bg",
+   "n": 10,
+   "median_a_minus_b": -0.07378412443680976,
+   "a_lower": 6,
+   "a_higher": 4,
+   "sign_p": 0.75390625
+  },
+  {
+   "a": "gs|m4",
+   "b": "gsml|m4",
+   "field": "scene",
+   "n": 10,
+   "median_a_minus_b": 0.06930994987487793,
+   "a_lower": 1,
+   "a_higher": 9,
+   "sign_p": 0.021484375
+  },
+  {
+   "a": "gs|m4",
+   "b": "gsml|m4",
+   "field": "de",
+   "n": 10,
+   "median_a_minus_b": 5.678683893357225,
+   "a_lower": 0,
+   "a_higher": 10,
+   "sign_p": 0.001953125
+  },
+  {
+   "a": "gs|m8",
+   "b": "gsrand|m8",
+   "field": "dog_bg",
+   "n": 10,
+   "median_a_minus_b": -0.8155057700364691,
+   "a_lower": 10,
+   "a_higher": 0,
+   "sign_p": 0.001953125
+  },
+  {
+   "a": "gs|m8",
+   "b": "gsrand|m8",
+   "field": "scene",
+   "n": 10,
+   "median_a_minus_b": 0.18908289074897766,
+   "a_lower": 0,
+   "a_higher": 10,
+   "sign_p": 0.001953125
+  },
+  {
+   "a": "gs|m8",
+   "b": "gsna0|m8",
+   "field": "dog_bg",
+   "n": 10,
+   "median_a_minus_b": 0.4003692892155566,
+   "a_lower": 0,
+   "a_higher": 10,
+   "sign_p": 0.001953125
+  },
+  {
+   "a": "gs|m8",
+   "b": "gsna0|m8",
+   "field": "de",
+   "n": 10,
+   "median_a_minus_b": 7.95973996621539,
+   "a_lower": 0,
+   "a_higher": 10,
+   "sign_p": 0.001953125
+  },
+  {
+   "a": "gs|m8",
+   "b": "gsml|m8",
+   "field": "dog_bg",
+   "n": 10,
+   "median_a_minus_b": 0.014652511922863987,
+   "a_lower": 5,
+   "a_higher": 5,
+   "sign_p": 1.0
+  },
+  {
+   "a": "gs|m8",
+   "b": "gsml|m8",
+   "field": "scene",
+   "n": 10,
+   "median_a_minus_b": 0.15943089127540588,
+   "a_lower": 0,
+   "a_higher": 10,
+   "sign_p": 0.001953125
+  },
+  {
+   "a": "gs|m8",
+   "b": "gsml|m8",
+   "field": "de",
+   "n": 10,
+   "median_a_minus_b": 14.37934968189495,
+   "a_lower": 0,
+   "a_higher": 10,
+   "sign_p": 0.001953125
+  },
+  {
+   "a": "gs|m4",
+   "b": "nr|m4",
+   "field": "dog_bg",
+   "n": 10,
+   "median_a_minus_b": -0.10863872195964981,
+   "a_lower": 6,
+   "a_higher": 4,
+   "sign_p": 0.75390625
+  },
+  {
+   "a": "gs|m4",
+   "b": "nr|m4",
+   "field": "scene",
+   "n": 10,
+   "median_a_minus_b": -0.3152735233306885,
+   "a_lower": 10,
+   "a_higher": 0,
+   "sign_p": 0.001953125
+  },
+  {
+   "a": "gs|m4",
+   "b": "nr|m4",
+   "field": "de",
+   "n": 10,
+   "median_a_minus_b": -12.993066579676011,
+   "a_lower": 10,
+   "a_higher": 0,
+   "sign_p": 0.001953125
+  },
+  {
+   "a": "gs|m4",
+   "b": "nr|m4",
+   "field": "dino_subj",
+   "n": 10,
+   "median_a_minus_b": 0.3045153319835663,
+   "a_lower": 1,
+   "a_higher": 9,
+   "sign_p": 0.021484375
+  },
+  {
+   "a": "gsrand|m4",
+   "b": "nrand|m4",
+   "field": "dog_bg",
+   "n": 10,
+   "median_a_minus_b": 0.010196261181707411,
+   "a_lower": 5,
+   "a_higher": 5,
+   "sign_p": 1.0
+  },
+  {
+   "a": "gsrand|m4",
+   "b": "nrand|m4",
+   "field": "scene",
+   "n": 10,
+   "median_a_minus_b": -0.3662879765033722,
+   "a_lower": 10,
+   "a_higher": 0,
+   "sign_p": 0.001953125
+  },
+  {
+   "a": "gsrand|m4",
+   "b": "nrand|m4",
+   "field": "de",
+   "n": 10,
+   "median_a_minus_b": -11.335139770735557,
+   "a_lower": 10,
+   "a_higher": 0,
+   "sign_p": 0.001953125
+  },
+  {
+   "a": "gsrand|m4",
+   "b": "nrand|m4",
+   "field": "dino_subj",
+   "n": 10,
+   "median_a_minus_b": 0.232376366853714,
+   "a_lower": 0,
+   "a_higher": 10,
+   "sign_p": 0.001953125
+  }
+ ],
+ "context": {
+  "Evelyn NA-RFM m1": {
+   "cfg_key": "narfm|mid|m1|all",
+   "n": 10,
+   "blur_x": 0.26461706766073756,
+   "scene": 0.47048863768577576,
+   "dino_subj": 0.7380912601947784,
+   "iou": 0.7270928626789619,
+   "on_target_and_pres": 0,
+   "resp_and_pres": 0,
+   "on_target": 0,
+   "response": 7,
+   "preserved": 0,
+   "measurable": 0
+  },
+  "Evelyn NA-RFM m2": {
+   "cfg_key": "narfm|mid|m2|all",
+   "n": 10,
+   "blur_x": 0.3747818588242663,
+   "scene": 0.5500434637069702,
+   "dino_subj": 0.6233541071414948,
+   "iou": 0.5722161147771682,
+   "on_target_and_pres": 0,
+   "resp_and_pres": 0,
+   "on_target": 0,
+   "response": 8,
+   "preserved": 0,
+   "measurable": 0
+  },
+  "Evelyn random m1": {
+   "cfg_key": "random|mid|m1|all",
+   "n": 10,
+   "blur_x": 0.2285435136036411,
+   "scene": 0.25081974267959595,
+   "dino_subj": 0.9147724211215973,
+   "iou": 0.8637246638747734,
+   "on_target_and_pres": 0,
+   "resp_and_pres": 0,
+   "on_target": 0,
+   "response": 8,
+   "preserved": 0,
+   "measurable": 3
+  },
+  "BokehDiff": {
+   "cfg_key": "bokeh",
+   "n": 9,
+   "blur_x": 0.5246037256154163,
+   "scene": 0.10221993923187256,
+   "dino_subj": 0.975296139717102,
+   "iou": 0.9804210599334073,
+   "on_target_and_pres": 7,
+   "resp_and_pres": 8,
+   "on_target": 7,
+   "response": 9,
+   "preserved": 8,
+   "measurable": 9
+  },
+  "post-hoc": {
+   "cfg_key": "posthoc",
+   "n": 10,
+   "blur_x": 0.6105355167564437,
+   "scene": 0.0,
+   "dino_subj": 1.0,
+   "iou": 0.9670123102271047,
+   "on_target_and_pres": 9,
+   "resp_and_pres": 9,
+   "on_target": 10,
+   "response": 10,
+   "preserved": 9,
+   "measurable": 10
+  }
+ },
+ "cases": [
+  "d01",
+  "d03",
+  "d04",
+  "d05",
+  "d06",
+  "d07",
+  "d08",
+  "d09",
+  "d10",
+  "d11"
+ ]
+}
