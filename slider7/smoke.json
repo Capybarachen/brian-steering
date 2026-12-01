@@ -1,0 +1,22 @@
+{
+ "case": "t01",
+ "n_lora": 160,
+ "scale0_vs_ref": 0.0,
+ "scale0_after_training_vs_ref": 0.0,
+ "scale1_after_20_steps_vs_ref": 10.427911122639975,
+ "first_grad": {
+  "up": 0.0014384322566911578,
+  "down": 0.0,
+  "n_up_nonzero": 160,
+  "n_modules": 160,
+  "finite": true
+ },
+ "params_changed": 320,
+ "n_params": 320,
+ "loss_first": 0.014526069164276123,
+ "sec_per_train_step": 0.1915097117424011,
+ "sec_per_image": 2.6892168521881104,
+ "est_total_min": 25.948419383366904,
+ "steps_on": 38,
+ "ok": true
+}

@@ -1,0 +1,43 @@
+{
+ "sha256": "9fbecc864a78ead6210d7b58b1ad0304ff4f390fefc58b3699677efbe018352e",
+ "frozen": {
+  "rank": 4,
+  "alpha": 1.0,
+  "lr": 0.0003,
+  "steps": 2500,
+  "n_seen": 6,
+  "n_unseen": 6,
+  "r_target": 4.0,
+  "targets": [
+   "bg",
+   "whole"
+  ],
+  "start_t": 750,
+  "scales": [
+   1,
+   2,
+   4
+  ],
+  "fixed_t": [
+   100,
+   300,
+   500,
+   700,
+   900
+  ],
+  "onestep_t": [
+   250,
+   500,
+   750
+  ],
+  "log_every": 50,
+  "eval_every": 500,
+  "seed": 7,
+  "modules": "transformer_blocks.*.(attn1|attn2).(to_q|to_k|to_v|to_out.0), ff.net.0.proj, ff.net.2"
+ },
+ "started": "2026-12-01 03:48:40",
+ "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+ "torch": "2.11.0+cu128",
+ "diffusers": "0.43.0",
+ "p48_out": "C:\\dsc180\\out\\gsteer_4070"
+}
